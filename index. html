@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MERITX | Student Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f5fb;
+    color: #172554;
+}
+
+header {
+    background: #101936;
+    color: white;
+    padding: 22px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+header p {
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+.container {
+    padding: 22px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    font-size: 24px;
+}
+
+.welcome p {
+    color: #64748b;
+    margin-top: 7px;
+}
+
+.points {
+    background: linear-gradient(135deg, #172554, #4338ca);
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.points h3 {
+    font-size: 15px;
+    color: #cbd5e1;
+}
+
+.points h1 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.level {
+    color: #a5f3fc;
+    font-weight: bold;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.card h2 {
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.section-title {
+    margin: 25px 0 15px;
+}
+
+.activity {
+    background: white;
+    padding: 17px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.positive {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.negative {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    background: #4338ca;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MERIT<span>X</span></div>
+    <p>Smart School Discipline System</p>
+</header>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Welcome back, Aiden! 👋</h2>
+        <p>SMK MERITX DEMO SCHOOL</p>
+    </div>
+
+    <div class="points">
+        <h3>AVAILABLE POINTS</h3>
+        <h1>850 XP</h1>
+        <div class="level">🏆 GOLD STUDENT</div>
+    </div>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>Total Merit</h3>
+            <h2>900</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Demerit</h3>
+            <h2>50</h2>
+        </div>
+
+    </div>
+
+    <h3 class="section-title">Recent Activities</h3>
+
+    <div class="activity">
+        <span>Helping Teacher</span>
+        <span class="positive">+10</span>
+    </div>
+
+    <div class="activity">
+        <span>Clean Classroom</span>
+        <span class="positive">+5</span>
+    </div>
+
+    <div class="activity">
+        <span>Late to School</span>
+        <span class="negative">-5</span>
+    </div>
+
+    <h3 class="section-title">🎁 Rewards</h3>
+
+    <div class="card">
+        <h3>Explore available rewards</h3>
+        <p style="margin-top:10px;color:#64748b;">
+            Exchange your points for exciting rewards!
+        </p>
+
+        <button onclick="alert('Reward Shop coming soon!')">
+            OPEN REWARD SHOP
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 MERITX. All Rights Reserved.
+</footer>
+
+</body>
+</html>
