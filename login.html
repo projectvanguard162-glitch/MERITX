@@ -114,6 +114,29 @@ button {
     </p>
 
 </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+const SUPABASE_URL = "https://wzxvwiycqvkhxdedeksl.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_JLvb9dgFfn0d4CxGF9pGDA_ACMZCA9L";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+async function signInWithGoogle() {
+    const { error } = await supabaseClient.auth.signInWithOAuth({
+        provider: 'google',
+        options: {
+            redirectTo: window.location.origin + '/MERITX/index.html'
+        }
+    });
+
+    if (error) {
+        alert('Login gagal: ' + error.message);
+    }
+}
+</script>
 </body>
 </html>
