@@ -126,8 +126,22 @@ const supabaseClient = window.supabase.createClient(
 );
 
 async function signInWithGoogle() {
-    const { error } = await supabaseClient.auth.signInWithOAuth({
-        provider: 'google',
+    try {
+        const { error } = await supabaseClient.auth.signInWithOAuth({
+            provider: 'google',
+            options: {
+                redirectTo: window.location.origin + '/MERITX/index.html'
+            }
+        });
+
+        if (error) {
+            alert('Login gagal: ' + error.message);
+        }
+    } catch (error) {
+        alert('Ralat: ' + error.message);
+    }
+}
+</script>
         options: {
             redirectTo: window.location.origin + '/MERITX/index.html'
         }
